@@ -1,0 +1,11 @@
+class
+object
+method
+attribute
+instance
+constructor
+destructor
+abstraction
+encapsulation
+inheritance
+polymorphism
